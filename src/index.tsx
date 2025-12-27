@@ -1,6 +1,5 @@
 import { Clipboard, showToast, Toast, showHUD, closeMainWindow } from "@raycast/api";
-import {log, takeScreenshot, cleanupScreenshot, findPix2tex, runPix2tex} from "./utils";
-
+import { log, takeScreenshot, cleanupScreenshot, findPix2tex, runPix2tex } from "./utils";
 
 /**
  Capture screenshot → OCR with pix2tex → Copy to clipboard
@@ -50,10 +49,8 @@ export default async function Command() {
 
     // Step 4: Clean output
     // Remove path to screenshot
-    const cleanedLatex = latex.includes(".png:") 
-      ? latex.substring(latex.indexOf(".png:") + 5).trim()
-      : latex.trim();
-    
+    const cleanedLatex = latex.includes(".png:") ? latex.substring(latex.indexOf(".png:") + 5).trim() : latex.trim();
+
     // Update latex variable with cleaned version
     const finalLatex = cleanedLatex;
 

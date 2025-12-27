@@ -6,14 +6,14 @@ import { promisify } from "util";
 
 // Common paths where pipx/homebrew install executables
 const COMMON_PATHS = [
-    "/opt/homebrew/bin",
-    "/usr/local/bin",
-    `${process.env.HOME}/.local/bin`, // pipx default location
-    `${process.env.HOME}/Library/Python/3.11/bin`,
-    `${process.env.HOME}/Library/Python/3.12/bin`,
-    `${process.env.HOME}/Library/Python/3.10/bin`,
-    "/usr/bin",
-  ];
+  "/opt/homebrew/bin",
+  "/usr/local/bin",
+  `${process.env.HOME}/.local/bin`, // pipx default location
+  `${process.env.HOME}/Library/Python/3.11/bin`,
+  `${process.env.HOME}/Library/Python/3.12/bin`,
+  `${process.env.HOME}/Library/Python/3.10/bin`,
+  "/usr/bin",
+];
 
 // Promisify exec for async/await usage
 export const execAsync = promisify(exec);
